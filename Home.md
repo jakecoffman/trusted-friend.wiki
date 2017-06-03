@@ -1,8 +1,6 @@
 Welcome to the Trusted Friend wiki!
 
-I'll put stuff here when I have time.
-
-== Permissions Explanation ==
+==Permissions Explanation==
 
 Trusted Friend gets your location when your friend asks for it. So this means many times you won't be looking at your phone when the request comes in. This is why you are asked immediately to authorize location. 
 
