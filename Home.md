@@ -11,3 +11,11 @@ If you have other questions about permissions, please file an [Issue](https://gi
 ## My friend didn't get my invite
 
 Trusted Friend doesn't send emails when you add a friend. Both parties must blindly add each other. I do this to give you an excuse to tell your friends that you don't want to share your location with. You're welcome.
+
+## I need help
+
+File an [Issue](https://github.com/jakecoffman/trusted-friend/issues).
+
+## I have a suggestion
+
+File an [Issue](https://github.com/jakecoffman/trusted-friend/issues).
